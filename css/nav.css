@@ -1,0 +1,16 @@
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;z-index:20;background:rgba(5,5,6,.68);-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 16px/1 var(--display);letter-spacing:-.02em}
+.brand svg{flex:none}
+.links{display:flex;gap:2px;margin-left:8px;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;font:500 14px/1 var(--body);text-decoration:none;color:var(--muted);padding:9px 12px;border-radius:8px;white-space:nowrap;transition:color .15s,background-color .15s}
+.links a:hover{color:var(--ink);background:var(--surface2)}
+.links a[aria-current="page"]{color:var(--ink);background:var(--surface2)}
+.coffee{margin-left:auto;display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:500 14px/1 var(--body);padding:0 14px;border-radius:999px;border:1px solid var(--line2);background:var(--surface);color:var(--ink);min-height:38px;transition:background-color .15s,border-color .15s}
+.coffee:hover{background:var(--surface2);border-color:rgba(255,255,255,.26)}
+.coffee .short{display:none}
+.lvl-chip{display:inline-flex;align-items:center;gap:6px;font:500 13px/1 var(--mono);color:var(--muted);padding:0 10px;min-height:30px;border-radius:999px;border:1px solid var(--line);text-decoration:none;white-space:nowrap}
+.lvl-chip b{color:var(--ink);font-weight:500}
+@media (max-width:900px) and (min-width:641px){.coffee .long{display:none}.coffee .short{display:inline}.links a{padding:9px 9px}.navin{flex-wrap:nowrap}.links{min-width:0;flex:0 1 auto}.brand,.coffee{flex:none;white-space:nowrap}.lvl-chip{display:none}}
+@media (max-width:640px){.nav{position:static}.navin{gap:8px;flex-wrap:wrap}.links{order:3;width:100%;margin-left:0}.coffee .long{display:none}.coffee .short{display:inline}.lvl-chip{display:none}}
