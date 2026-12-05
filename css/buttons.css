@@ -1,0 +1,6 @@
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:500 15px/1.2 var(--body);padding:0 18px;min-height:44px;border-radius:10px;border:1px solid var(--line2);background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none;transition:background-color .15s,border-color .15s,box-shadow .15s}
+.btn:hover{background:var(--surface2);border-color:rgba(255,255,255,.26)}
+.btn.pri{background:#f4f4f5;border-color:#f4f4f5;color:#09090b;font-weight:600}
+.btn.pri:hover{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.08)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.big{width:100%;min-height:50px;font-size:16px}
