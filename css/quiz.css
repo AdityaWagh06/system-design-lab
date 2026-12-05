@@ -1,0 +1,26 @@
+.quiz{display:flex;flex-direction:column;gap:12px;margin-bottom:18px;counter-reset:opt}
+.qq{font:600 18px/1.4 var(--display);letter-spacing:-.015em}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;min-height:50px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025);color:var(--ink);font:15px/1.4 var(--body);cursor:pointer;counter-increment:opt;transition:background-color .15s,border-color .15s}
+.opt::before{content:counter(opt,upper-alpha);flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:7px;border:1px solid var(--line2);font:500 12px/1 var(--mono);color:var(--muted)}
+.opt:hover:not(:disabled){border-color:var(--line2);background:var(--surface2)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:rgba(52,211,153,.5);background:var(--okbg)}
+.opt.ok::before{border-color:var(--ok);color:var(--ok)}
+.opt.bad{border-color:rgba(248,113,113,.5);background:var(--badbg)}
+.opt.bad::before{border-color:var(--bad);color:var(--bad)}
+.verdict{font:600 15px/1.3 var(--display)}
+.verdict.ok{color:var(--ok)}.verdict.bad{color:var(--bad)}
+.linkbtn{align-self:flex-start;background:none;border:0;padding:8px 0;color:var(--accent);font:500 14px var(--body);cursor:pointer}
+.linkbtn:hover{text-decoration:underline}
+.check{list-style:none;padding:0!important;margin:12px 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px}
+.check li{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--faint)}
+.check li::before{content:"";width:14px;height:14px;border:1px solid var(--line2);border-radius:4px;flex:none}
+.check li.on{color:var(--ink)}
+.check li.on::before{background:var(--ok);border-color:var(--ok)}
+.finish{padding:20px;border:1px solid rgba(52,211,153,.35);background:linear-gradient(180deg,rgba(52,211,153,.12),rgba(52,211,153,.04));border-radius:14px;color:var(--ink);display:flex;flex-direction:column;gap:10px}
+.finish .fin-h{font:600 20px/1.25 var(--display);letter-spacing:-.02em}
+.finish .gain{font:500 13px/1 var(--mono);color:var(--ok)}
+.finish .btn{align-self:flex-start}
+.finish .soft{font-size:14px;color:var(--muted)}
+.finish .soft a{color:var(--ink)}
